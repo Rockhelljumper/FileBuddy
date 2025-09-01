@@ -1,0 +1,230 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - main [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e7]:
+        - generic [ref=e8]:
+          - img [ref=e9]
+          - generic [ref=e12]:
+            - heading "FileBuddy" [level=1] [ref=e13]
+            - paragraph [ref=e14]: AI-Powered File Management
+        - generic [ref=e18]: healthy
+      - generic [ref=e19]:
+        - generic [ref=e20]:
+          - generic [ref=e22]:
+            - generic [ref=e23]:
+              - paragraph [ref=e24]: Total Files
+              - paragraph [ref=e25]: "7"
+            - img [ref=e27]
+          - generic [ref=e31]:
+            - generic [ref=e32]:
+              - paragraph [ref=e33]: Pending
+              - paragraph [ref=e34]: "0"
+            - img [ref=e36]
+          - generic [ref=e40]:
+            - generic [ref=e41]:
+              - paragraph [ref=e42]: Processing
+              - paragraph [ref=e43]: "0"
+            - img [ref=e45]
+          - generic [ref=e51]:
+            - generic [ref=e52]:
+              - paragraph [ref=e53]: Completed
+              - paragraph [ref=e54]: "6"
+            - img [ref=e56]
+          - generic [ref=e60]:
+            - generic [ref=e61]:
+              - paragraph [ref=e62]: Queue Size
+              - paragraph [ref=e63]: "0"
+            - img [ref=e65]
+        - navigation [ref=e69]:
+          - button "File Management" [ref=e70] [cursor=pointer]
+          - button "Settings" [ref=e71] [cursor=pointer]
+        - generic [ref=e73]:
+          - generic [ref=e74]:
+            - generic [ref=e75]:
+              - heading "Upload Files" [level=2] [ref=e76]
+              - button "Process All Pending" [ref=e77] [cursor=pointer]:
+                - img [ref=e78] [cursor=pointer]
+                - generic [ref=e80] [cursor=pointer]: Process All Pending
+            - generic [ref=e81]:
+              - button "Choose File" [ref=e82] [cursor=pointer]
+              - img [ref=e83]
+              - paragraph [ref=e86]:
+                - generic [ref=e87]: Click to upload
+                - text: or drag and drop
+              - paragraph [ref=e88]: TXT and PDF files only
+          - generic [ref=e89]:
+            - generic [ref=e92]:
+              - img [ref=e93]
+              - textbox "Search files by name..." [ref=e96]
+            - combobox [ref=e98]:
+              - option "All Status" [selected]
+              - option "Pending"
+              - option "Processing"
+              - option "Completed"
+              - option "Failed"
+          - generic [ref=e99]:
+            - heading "Files (7)" [level=2] [ref=e102]
+            - table [ref=e104]:
+              - rowgroup [ref=e105]:
+                - row "File Name Status Priority Type Size Added AI Suggestions" [ref=e106]:
+                  - cell [ref=e107]:
+                    - checkbox [ref=e108]
+                  - cell [ref=e109]
+                  - cell "File Name" [ref=e110]
+                  - cell "Status" [ref=e111]
+                  - cell "Priority" [ref=e112]
+                  - cell "Type" [ref=e113]
+                  - cell "Size" [ref=e114]
+                  - cell "Added" [ref=e115]
+                  - cell "AI Suggestions" [ref=e116]
+              - rowgroup [ref=e117]:
+                - row "realtime_test.txt completed 0 txt 52.0 B in about 3 hours Available" [ref=e118]:
+                  - cell [ref=e119]:
+                    - checkbox [ref=e120]
+                  - cell [ref=e121]:
+                    - button [ref=e122] [cursor=pointer]:
+                      - img [ref=e123] [cursor=pointer]
+                  - cell "realtime_test.txt" [ref=e125]:
+                    - generic [ref=e127]: realtime_test.txt
+                  - cell "completed" [ref=e128]:
+                    - generic [ref=e129]: completed
+                  - cell "0" [ref=e130]:
+                    - generic [ref=e131]: "0"
+                  - cell "txt" [ref=e132]:
+                    - generic [ref=e133]: txt
+                  - cell "52.0 B" [ref=e134]
+                  - cell "in about 3 hours" [ref=e135]:
+                    - generic "Aug 31, 2025 21:50" [ref=e136]: in about 3 hours
+                  - cell "Available" [ref=e137]:
+                    - generic [ref=e138]:
+                      - img [ref=e139]
+                      - generic [ref=e142]: Available
+                - row "Rachel's Termination Call.docx completed 0 docx 14.1 KB in about 3 hours Available" [ref=e143]:
+                  - cell [ref=e144]:
+                    - checkbox [ref=e145]
+                  - cell [ref=e146]:
+                    - button [ref=e147] [cursor=pointer]:
+                      - img [ref=e148] [cursor=pointer]
+                  - cell "Rachel's Termination Call.docx" [ref=e150]:
+                    - generic [ref=e152]: Rachel's Termination Call.docx
+                  - cell "completed" [ref=e153]:
+                    - generic [ref=e154]: completed
+                  - cell "0" [ref=e155]:
+                    - generic [ref=e156]: "0"
+                  - cell "docx" [ref=e157]:
+                    - generic [ref=e158]: docx
+                  - cell "14.1 KB" [ref=e159]
+                  - cell "in about 3 hours" [ref=e160]:
+                    - generic "Aug 31, 2025 21:50" [ref=e161]: in about 3 hours
+                  - cell "Available" [ref=e162]:
+                    - generic [ref=e163]:
+                      - img [ref=e164]
+                      - generic [ref=e167]: Available
+                - row "monitoring_test_copy.pdf completed 0 pdf 587.7 KB in about 3 hours Available" [ref=e168]:
+                  - cell [ref=e169]:
+                    - checkbox [ref=e170]
+                  - cell [ref=e171]:
+                    - button [ref=e172] [cursor=pointer]:
+                      - img [ref=e173] [cursor=pointer]
+                  - cell "monitoring_test_copy.pdf" [ref=e175]:
+                    - generic [ref=e177]: monitoring_test_copy.pdf
+                  - cell "completed" [ref=e178]:
+                    - generic [ref=e179]: completed
+                  - cell "0" [ref=e180]:
+                    - generic [ref=e181]: "0"
+                  - cell "pdf" [ref=e182]:
+                    - generic [ref=e183]: pdf
+                  - cell "587.7 KB" [ref=e184]
+                  - cell "in about 3 hours" [ref=e185]:
+                    - generic "Aug 31, 2025 21:50" [ref=e186]: in about 3 hours
+                  - cell "Available" [ref=e187]:
+                    - generic [ref=e188]:
+                      - img [ref=e189]
+                      - generic [ref=e192]: Available
+                - row "monitoring_test_copy - Copy.pdf completed 0 pdf 587.7 KB in about 3 hours Available" [ref=e193]:
+                  - cell [ref=e194]:
+                    - checkbox [ref=e195]
+                  - cell [ref=e196]:
+                    - button [ref=e197] [cursor=pointer]:
+                      - img [ref=e198] [cursor=pointer]
+                  - cell "monitoring_test_copy - Copy.pdf" [ref=e200]:
+                    - generic [ref=e202]: monitoring_test_copy - Copy.pdf
+                  - cell "completed" [ref=e203]:
+                    - generic [ref=e204]: completed
+                  - cell "0" [ref=e205]:
+                    - generic [ref=e206]: "0"
+                  - cell "pdf" [ref=e207]:
+                    - generic [ref=e208]: pdf
+                  - cell "587.7 KB" [ref=e209]
+                  - cell "in about 3 hours" [ref=e210]:
+                    - generic "Aug 31, 2025 21:50" [ref=e211]: in about 3 hours
+                  - cell "Available" [ref=e212]:
+                    - generic [ref=e213]:
+                      - img [ref=e214]
+                      - generic [ref=e217]: Available
+                - row "monitoring_test.txt completed 0 txt 71.0 B in about 3 hours Available" [ref=e218]:
+                  - cell [ref=e219]:
+                    - checkbox [ref=e220]
+                  - cell [ref=e221]:
+                    - button [ref=e222] [cursor=pointer]:
+                      - img [ref=e223] [cursor=pointer]
+                  - cell "monitoring_test.txt" [ref=e225]:
+                    - generic [ref=e227]: monitoring_test.txt
+                  - cell "completed" [ref=e228]:
+                    - generic [ref=e229]: completed
+                  - cell "0" [ref=e230]:
+                    - generic [ref=e231]: "0"
+                  - cell "txt" [ref=e232]:
+                    - generic [ref=e233]: txt
+                  - cell "71.0 B" [ref=e234]
+                  - cell "in about 3 hours" [ref=e235]:
+                    - generic "Aug 31, 2025 21:50" [ref=e236]: in about 3 hours
+                  - cell "Available" [ref=e237]:
+                    - generic [ref=e238]:
+                      - img [ref=e239]
+                      - generic [ref=e242]: Available
+                - row "Test.txt failed 0 txt Unknown in about 3 hours None" [ref=e243]:
+                  - cell [ref=e244]:
+                    - checkbox [ref=e245]
+                  - cell [ref=e246]:
+                    - button [ref=e247] [cursor=pointer]:
+                      - img [ref=e248] [cursor=pointer]
+                  - cell "Test.txt" [ref=e250]:
+                    - generic [ref=e252]: Test.txt
+                  - cell "failed" [ref=e253]:
+                    - generic [ref=e254]: failed
+                  - cell "0" [ref=e255]:
+                    - generic [ref=e256]: "0"
+                  - cell "txt" [ref=e257]:
+                    - generic [ref=e258]: txt
+                  - cell "Unknown" [ref=e259]
+                  - cell "in about 3 hours" [ref=e260]:
+                    - generic "Aug 31, 2025 21:29" [ref=e261]: in about 3 hours
+                  - cell "None" [ref=e262]:
+                    - generic [ref=e263]: None
+                - row "2Barrels Cover Letter.pdf completed 0 pdf 587.7 KB in about 3 hours Available" [ref=e264]:
+                  - cell [ref=e265]:
+                    - checkbox [ref=e266]
+                  - cell [ref=e267]:
+                    - button [ref=e268] [cursor=pointer]:
+                      - img [ref=e269] [cursor=pointer]
+                  - cell "2Barrels Cover Letter.pdf" [ref=e271]:
+                    - generic [ref=e273]: 2Barrels Cover Letter.pdf
+                  - cell "completed" [ref=e274]:
+                    - generic [ref=e275]: completed
+                  - cell "0" [ref=e276]:
+                    - generic [ref=e277]: "0"
+                  - cell "pdf" [ref=e278]:
+                    - generic [ref=e279]: pdf
+                  - cell "587.7 KB" [ref=e280]
+                  - cell "in about 3 hours" [ref=e281]:
+                    - generic "Aug 31, 2025 21:21" [ref=e282]: in about 3 hours
+                  - cell "Available" [ref=e283]:
+                    - generic [ref=e284]:
+                      - img [ref=e285]
+                      - generic [ref=e288]: Available
+  - alert [ref=e289]
+```

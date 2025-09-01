@@ -1,0 +1,42 @@
+WEEKLY TEAM MEETING NOTES
+Date: January 15, 2024
+Time: 2:00 PM - 3:00 PM
+Attendees: John Smith (PM), Sarah Johnson (Dev), Mike Chen (QA), Lisa Brown (Design)
+
+AGENDA ITEMS:
+
+1. PROJECT STATUS UPDATE
+   - FileBuddy MVP development is 80% complete
+   - Backend API endpoints are implemented
+   - Frontend UI components are in progress
+   - Database schema has been finalized
+
+2. TECHNICAL DECISIONS
+   - Decided to use MSSQL for production database
+   - Redis will handle async job queuing
+   - OpenAI integration for Phase 1, local AI for Phase 2
+   - Docker Compose for easy deployment
+
+3. CURRENT BLOCKERS
+   - Waiting for OpenAI API access approval
+   - Need to finalize folder structure rules
+   - Performance testing pending
+
+4. ACTION ITEMS
+   - Sarah: Complete frontend file table component (Due: Jan 18)
+   - Mike: Set up automated testing pipeline (Due: Jan 20)
+   - Lisa: Finalize UI mockups for settings page (Due: Jan 17)
+   - John: Document API endpoints (Due: Jan 19)
+
+5. NEXT MEETING
+   - Date: January 22, 2024
+   - Time: 2:00 PM
+   - Focus: Demo preparation and deployment planning
+
+NOTES:
+- Client demo scheduled for January 25, 2024
+- Need to prepare sample data and test scenarios
+- Consider adding file preview functionality for Phase 2
+- Discuss pricing model for cloud deployment
+
+Meeting adjourned at 3:05 PM.

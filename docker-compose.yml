@@ -1,0 +1,125 @@
+version: "3.8"
+
+services:
+  # MSSQL Database
+  mssql:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: filebuddy-mssql
+    environment:
+      - ACCEPT_EULA=Y
+      - SA_PASSWORD=FileBuddy123!
+      - MSSQL_PID=Express
+    ports:
+      - "1434:1433"
+    volumes:
+      - mssql_data:/var/opt/mssql
+      - ./database/init:/docker-entrypoint-initdb.d
+    networks:
+      - filebuddy-network
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "/opt/mssql-tools/bin/sqlcmd -S localhost -U sa -P FileBuddy123! -Q 'SELECT 1' || exit 1",
+        ]
+      interval: 30s
+      timeout: 30s
+      retries: 10
+      start_period: 60s
+
+  # Redis Queue
+  redis:
+    image: redis:7-alpine
+    container_name: filebuddy-redis
+    ports:
+      - "6380:6379"
+    volumes:
+      - redis_data:/data
+    networks:
+      - filebuddy-network
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+
+  # Backend API
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: filebuddy-backend
+    ports:
+      - "8000:8000"
+    environment:
+      - INPUT_FOLDER=/app/input
+      - OUTPUT_FOLDER=/app/output
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - REDIS_URL=redis://redis:6379
+      - MSSQL_SERVER=mssql
+      - MSSQL_USER=sa
+      - MSSQL_PASSWORD=FileBuddy123!
+      - MSSQL_DB=Filebuddy
+      - MSSQL_PORT=1433
+    volumes:
+      - ./input:/app/input
+      - ./output:/app/output
+      - ./backend:/app
+    depends_on:
+      - mssql
+      - redis
+    networks:
+      - filebuddy-network
+    restart: unless-stopped
+
+  # Worker for async processing
+  worker:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: filebuddy-worker
+    command: python start_worker.py
+    environment:
+      - INPUT_FOLDER=/app/input
+      - OUTPUT_FOLDER=/app/output
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - REDIS_URL=redis://redis:6379
+      - MSSQL_SERVER=mssql
+      - MSSQL_USER=sa
+      - MSSQL_PASSWORD=FileBuddy123!
+      - MSSQL_DB=Filebuddy
+      - MSSQL_PORT=1433
+    volumes:
+      - ./input:/app/input
+      - ./output:/app/output
+      - ./backend:/app
+    depends_on:
+      - mssql
+      - redis
+    networks:
+      - filebuddy-network
+    restart: unless-stopped
+
+  # Frontend
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: filebuddy-frontend
+    ports:
+      - "3002:3000"
+    environment:
+      - NEXT_PUBLIC_API_URL=http://localhost:8000
+    depends_on:
+      - backend
+    networks:
+      - filebuddy-network
+    restart: unless-stopped
+
+volumes:
+  mssql_data:
+  redis_data:
+
+networks:
+  filebuddy-network:
+    driver: bridge

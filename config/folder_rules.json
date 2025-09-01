@@ -1,0 +1,38 @@
+{
+  "folder_structure": {
+    "documents": {
+      "contracts": ["contract", "agreement", "terms"],
+      "invoices": ["invoice", "bill", "receipt"],
+      "reports": ["report", "analysis", "summary"],
+      "correspondence": ["letter", "email", "memo"]
+    },
+    "personal": {
+      "financial": ["bank", "tax", "finance"],
+      "medical": ["medical", "health", "prescription"],
+      "legal": ["legal", "court", "lawyer"]
+    },
+    "work": {
+      "projects": ["project", "proposal", "plan"],
+      "meetings": ["meeting", "agenda", "minutes"],
+      "presentations": ["presentation", "slides", "deck"]
+    },
+    "reference": {
+      "manuals": ["manual", "guide", "instruction"],
+      "research": ["research", "study", "paper"],
+      "specifications": ["spec", "requirement", "standard"]
+    }
+  },
+  "naming_rules": {
+    "date_format": "YYYY-MM-DD",
+    "separator": "_",
+    "case": "lowercase",
+    "max_length": 100,
+    "remove_chars": ["<", ">", ":", "\"", "/", "\\", "|", "?", "*"],
+    "replace_spaces": true
+  },
+  "ai_prompts": {
+    "classification": "Analyze this document and suggest the most appropriate folder category and filename based on its content.",
+    "naming": "Suggest a descriptive filename that clearly indicates the document's purpose and content.",
+    "tagging": "Provide relevant tags that would help with searching and organizing this document."
+  }
+}
